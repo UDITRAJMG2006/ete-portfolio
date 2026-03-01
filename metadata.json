@@ -1,0 +1,7 @@
+{
+  "name": "Uditraj M Ghanta - ETE Portfolio",
+  "description": "A modern, animated portfolio for an Electronics and Telecommunication Engineering student.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
