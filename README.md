@@ -1,6 +1,6 @@
 # Uditraj M Ghanta - ETE Portfolio
 
-A modern, high-performance, and deeply animated portfolio designed for an **Electronics and Telecommunication Engineering (ETE)** student. This portfolio showcases technical skills, projects, and research interests with a focus on signal processing, embedded systems, and RF engineering.
+A modern, high-performance, and deeply animated portfolio designed for an **Electronics and Telecommunication Engineering (ENTC/EXTC)** student. This portfolio showcases technical skills, projects, and research interests with a focus on signal processing, embedded systems, and RF engineering.
 
 ## 🚀 Live Demo
 [Insert your GitHub Pages or Vercel link here]
